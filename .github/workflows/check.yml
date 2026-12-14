@@ -60,6 +60,7 @@ jobs:
 
       - name: Run pipeline
         env:
+          OPTIMAL_API: "https://bestcf.pages.dev/tiancheng/mini.txt"
           CHECK_WORKER: "https://${{ secrets.DOMAIN }}/check?sstp=vpn:vpn@"
           CHECK_CONCURRENCY: ${{ github.event.inputs.concurrency || '20' }}
           CHECK_TIMEOUT: ${{ github.event.inputs.timeout || '25' }}
